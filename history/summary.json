@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/quanghd.me.ico",
     "slug": "quang-hd-s-website",
     "status": "up",
-    "uptime": "63.37%",
+    "uptime": "63.39%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "17.07%",
-    "time": 1318,
-    "timeDay": 1497,
-    "timeWeek": 1379,
-    "timeMonth": 1236,
-    "timeYear": 1318,
+    "uptimeYear": "17.22%",
+    "time": 1314,
+    "timeDay": 1267,
+    "timeWeek": 1235,
+    "timeMonth": 1230,
+    "timeYear": 1314,
     "dailyMinutesDown": {
       "2026-10-02": 542,
       "2026-10-01": 1440,
@@ -318,7 +318,6 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
       "2026-10-13": 474
     }
   },
@@ -328,7 +327,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/tienlen-ghidiem.quanghd.me.ico",
     "slug": "tien-len-ghi-diem",
     "status": "down",
-    "uptime": "55.47%",
+    "uptime": "55.45%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -339,6 +338,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
+      "2026-12-04": 804,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -702,8 +702,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   },
   {
@@ -712,7 +711,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog.quanghd.me.ico",
     "slug": "quang-hd-s-blog",
     "status": "down",
-    "uptime": "56.21%",
+    "uptime": "56.19%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -723,6 +722,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
+      "2026-12-04": 804,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -1086,8 +1086,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   },
   {
@@ -1096,7 +1095,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/donate.quanghd.me.ico",
     "slug": "quang-hd-s-donation-website",
     "status": "down",
-    "uptime": "56.21%",
+    "uptime": "56.19%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1107,6 +1106,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
+      "2026-12-04": 804,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -1470,8 +1470,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   }
 ]
